@@ -85,7 +85,7 @@ const DEF=Object.assign({},ST);
 let GR=TREES[0][1],LP=null,TP=null,STP=null,GS=null,ORP=null;
 const CREAM='#e8dcc0';
 // jadwal animasi (detik, dihitung sejak layar diketuk)
-const T={g0:.8,g1:6.5,gar:6.5,orn:8.2,star:10.4,gift:11.4,text:14.2};
+const T={g0:.8,g1:6.5,gar:6.5,orn:8.2,star:10.4,gift:11.4,text:2};
 const P=[];
 const R=u=>0.07+0.92*Math.pow(1-u,0.95),Y0=u=>-0.82+u*1.72;
 function add(o){if(o.k===undefined)o.k=(rnd()*4)|0;if(o.s===undefined)o.s=.5+.5*rnd();o.ph=o.ph||0;o.rv=o.rv||0;o.hr=(o.y+1.03)/2;o.ang=Math.atan2(o.z,o.x)/TAU+.5;o.hz=rnd();o.h=o.hr;P.push(o)}
